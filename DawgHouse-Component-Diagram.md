@@ -1,2 +1,3 @@
 
-![DawgHouse Component Diagram(1)](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/98792398/901b4bed-95c9-4229-88f9-2b773b2f201d)
+
+![DawgHouse Component Diagram](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/98792398/2ace3d62-ebd2-4724-a388-4f1e91c31bb1)
