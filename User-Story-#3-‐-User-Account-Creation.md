@@ -24,8 +24,8 @@ Given I am on the account creation page,
 And I enter a dawgtag that is already in use by another user,  
 Then I should see an error message indicating that the chosen dawgtag is already taken. 
 
-- Scenario: Required Fields Empty
-Given I am on the account creation page,  
+- Scenario: Required Fields Empty  
+Given I am on the account creation page,    
 When I submit the form without filling out one or more of the required fields,  
 Then I should see an error message indicating that all required fields must be completed.  
 
