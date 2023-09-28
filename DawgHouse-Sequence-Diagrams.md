@@ -1,3 +1,3 @@
-![Treat](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/124697781/fed82209-985c-4f72-8505-7ae67f32d267)
-![Searching](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/124697781/0f49d42d-e253-4031-8f23-3fd3e152bd1f)
-![Barking](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/124697781/b0035b7e-74eb-4918-83e5-5f73d2d88518)
+![Barking (1)](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/124697781/eedc4eca-cec5-4e85-917e-fec1f43de52b)
+![Searching (1)](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/124697781/8f40666f-0516-48d4-a041-8650df6ceb4a)
+![Treat (1)](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/124697781/c2ab605e-633e-44af-91a7-d88676aac78f)
