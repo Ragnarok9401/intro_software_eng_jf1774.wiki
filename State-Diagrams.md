@@ -1,0 +1,7 @@
+![Sniff Request](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/117935721/380aadd9-fe29-4b4e-966e-35bff49ef32f)
+![Yips and Howls](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/117935721/a8307029-28e9-4c72-b704-b57717ae5a1d)
+![Account Creation](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/117935721/9a700f86-6982-438e-962e-ed31708cb1e0)
+![Account Login](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/117935721/209a84ca-5a3c-46b5-b093-6b0c77efb61f)
+![Barks and Likes](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/117935721/185e0722-6183-4c5e-8a11-7e3b1e50a8f7)
+![Login Page](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/117935721/ae8ef45f-b029-4778-96cc-8e6d2da6318d)
+![Profile Page](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/117935721/6a4b39ba-abd8-4d72-9e22-0cfd56c7dca7)
