@@ -4,3 +4,6 @@
 ![Log In Sequence Diagram](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/124697781/df4a62e2-a9b0-47b8-a4ad-81b24823b4af)
 ![Create Account](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/124697781/93505ab9-d958-472d-a4b3-0f298a2d15ab)
 ![Sequence diagram](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/124697781/c3df0927-abf5-43f5-8cb4-f1c4b578289d)
+![Howl](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/124697781/912ca1d6-dd4f-4738-aeef-52affe4ac6b3)
+![Homepage](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/124697781/750da502-712a-49ff-9854-5faff0629911)
+![Yip](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/124697781/21f66b51-876d-4c78-ac1f-94ee7100457c)
