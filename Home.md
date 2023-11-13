@@ -37,5 +37,6 @@
 - Basic Login Functionality: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/Test-Cases-%E2%80%90-Basic-Login-Functionality
 - Basic Sniff Request Functionality: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/Test-Cases-%E2%80%90-Sniff-Request-Functionality
 - Howl Functionality: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/Test-Cases-%E2%80%90-Howl-(repost)-Functionality
+- Yip Functionality: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/Test-Cases-%E2%80%90-Yip-Functionality
 
 ## User Acceptance Tests
