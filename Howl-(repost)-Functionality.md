@@ -14,7 +14,7 @@
 * Status: Passed
 ![image](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/117935721/3aa92563-6bf2-4911-8d74-19dd32691593)
 
-## Test Case 3: Un-howl a post
+## Test Case 3: Un-howl a Bark
 * Input: Click the howl button again after already howling it
 * Expected Output: Post is removed from the user's timeline
 * Status: Passed
