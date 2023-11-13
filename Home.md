@@ -34,3 +34,5 @@
 ## Test Cases
 - Account Creation Functionality: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/Test-Cases-%E2%80%90-Account-Creation-Functionality
 - Basic Login Functionality: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/Test-Cases-%E2%80%90-Basic-Login-Functionality
+
+## User Acceptance Tests
