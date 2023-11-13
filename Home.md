@@ -18,6 +18,7 @@
 - Meeting Minutes 10/16/2023: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/Meeting-Minutes-10-16-23
 - Meeting Minutes 10/26/2023: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/Meeting-Minutes-10-26-23
 - Meeting Minutes 11/10/2023: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/Meeting-Minutes-11-10-2023
+- Meeting Minutes 11/13/2023: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/Meeting-Minutes-11-13-2023
 
 ## User Stories
 - SRS Document: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/User-Story-%231-%E2%80%90-SRS-Document
