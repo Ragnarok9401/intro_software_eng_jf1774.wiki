@@ -20,5 +20,4 @@
 * Expected Output: Bark will contain only 1,000 characters
 
 * Test Status: passed
-Input: Enter in text that goes beyond the character limit of 1,000.
-Expected Output: 
+
