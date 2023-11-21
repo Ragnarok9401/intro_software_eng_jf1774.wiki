@@ -16,5 +16,9 @@
 * Test Status: passed
 
 ## Test Case 3: Bark Character Limit
+* Input: Enter a message that exceeds the character limit of 1,000.
+* Expected Output: Bark will contain only 1,000 characters
+
+* Test Status: passed
 Input: Enter in text that goes beyond the character limit of 1,000.
 Expected Output: 
