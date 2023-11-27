@@ -21,17 +21,6 @@ And at the top of the feed, there is a text bar,
 When I type a new Bark and submit it,  
 Then the new Bark should be posted and displayed on the homepage.  
 
-- Scenario: Adding Friends  
-Given I am on the homepage,  
-And at the end of the feed, there is a link,  
-When I click on the link,  
-Then I should be directed to the search page where I can add more friends, and the link text can say something like "Hungry for more? Sniff new friends!"  
-
-- Scenario: Empty Timeline  
-Given I am on the homepage,  
-And my timeline is empty (no Barks from me or my friends),  
-Then a message should be displayed, offering options to post a new Bark or navigate to the search page to add friends.  
-
 # Task Breakdown:
 ## Frontend:
 - Design the homepage with the feed displaying Barks in descending order.
