@@ -1,5 +1,5 @@
-# User Acceptance Testing: Login
-## Test Case 1: Valid Login
+# User Acceptance Testing: Signup
+## Test Case 1: Valid Signup
 ### Objective:
 * To verify that users can successfully create an account.
 ### Steps:
