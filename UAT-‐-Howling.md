@@ -1,4 +1,4 @@
-## Criteria 1:
+## Criteria 1: Howling a Bark
 Given I am on my homepage and I see a friend's Bark,
 When I click a "Howl" button located underneath the Bark,
 And I confirm the action,
