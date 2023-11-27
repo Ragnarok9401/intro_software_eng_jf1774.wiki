@@ -15,3 +15,4 @@ Status: Passed
 
 ![image](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/117935721/c14c66cf-1091-4bd5-92a2-d1546c30481f)
 
+https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/User-Story-%235-%E2%80%90-Giving-Treats
