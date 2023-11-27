@@ -47,3 +47,6 @@
 - Homepage UAT: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/User-Story-%238-%E2%80%90-Homepage
 - Howling UAT: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/UAT-%E2%80%90-Howling
 - Giving Treat UAT: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/UAT-%E2%80%90-Giving-Treat
+
+## Gantt Chart Link
+- https://docs.google.com/spreadsheets/d/1E13nflGRHsEVxSCaaD38a3iyKztRhrdegIfbSIzj4qc/edit#gid=219843655
