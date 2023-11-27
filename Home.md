@@ -40,3 +40,5 @@
 - Yip Functionality: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/Test-Cases-%E2%80%90-Yip-Functionality
 
 ## User Acceptance Tests
+- Login UAT: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/UAT-%E2%80%90-Login
+- Searching for a User UAT: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/UAT-%E2%80%90-Searching-for-a-User
