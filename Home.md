@@ -42,3 +42,6 @@
 ## User Acceptance Tests
 - Login UAT: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/UAT-%E2%80%90-Login
 - Searching for a User UAT: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/UAT-%E2%80%90-Searching-for-a-User
+- Commenting on Barks UAT: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/UAT-%E2%80%90-Commenting-on-Barks
+- Posting Barks UAT: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/UAT-%E2%80%90-Posting-a-Bark
+- Homepage UAT: https://github.com/Ragnarok9401/intro_software_eng_jf1774/wiki/User-Story-%238-%E2%80%90-Homepage
