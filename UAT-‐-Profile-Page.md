@@ -11,8 +11,8 @@
 ### Status:
 * Passed
 ![image](https://github.com/Ragnarok9401/intro_software_eng_jf1774/assets/124697781/871c271d-3106-4d47-96f8-3ec4a68673a0)
-## Test Case 2: 
-### Objective: Friend Profile Page
+## Test Case 2: Friend Profile Page
+### Objective: 
 * To ensure that users are able to successfully see their friend's profile page.
 ### Steps:
 * Log into DawgHouse
